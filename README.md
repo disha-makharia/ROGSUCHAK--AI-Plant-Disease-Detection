@@ -1,0 +1,1 @@
+# ROGSUCHAK--AI-Plant-Disease-Detection
