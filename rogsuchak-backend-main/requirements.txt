@@ -1,0 +1,13 @@
+
+
+fastapi
+uvicorn
+torch
+torchvision
+timm
+Pillow
+gdown
+python-multipart
+gdown==4.7.1
+
+requests

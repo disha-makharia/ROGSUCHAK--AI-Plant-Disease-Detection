@@ -37,7 +37,7 @@ const Diagnosis = () => {
         }
       );
       const data = await response.json();
-      let value = data.predicted_class.replaceAll("_"," ")
+      let value = data.prediction.replaceAll("_"," ")
       value = value.replaceAll("  "," ")
       console.log(value);
       setLoading(false)
